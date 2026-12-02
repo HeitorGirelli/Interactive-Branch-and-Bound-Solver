@@ -1,0 +1,91 @@
+.formulation {
+  margin-bottom: 18px;
+}
+
+.model-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr;
+  margin: 0;
+}
+
+.model-grid > div {
+  min-width: 0;
+  padding: 16px 20px;
+}
+
+.model-grid > div + div {
+  border-inline-start: 1px solid #e0e7e9;
+}
+
+.model-grid dt {
+  color: #536676;
+  font-size: .875rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.model-grid dd {
+  margin: 0;
+}
+
+.model-equation,
+.model-constraints {
+  font: 1.125rem/1.5 Cambria, Georgia, serif;
+}
+
+.model-objective {
+  background: #eef8f6;
+}
+
+.model-objective .model-equation {
+  color: #105e59;
+  font-size: clamp(1.25rem, 2vw, 1.625rem);
+}
+
+.model-constraints {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.model-domain {
+  color: #536676;
+  font-size: .875rem;
+}
+
+.formulation-log {
+  margin-top: 18px;
+}
+
+@media (max-width: 700px) {
+  .model-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .model-grid > div + div {
+    border-inline-start: 0;
+    border-top: 1px solid #e0e7e9;
+  }
+}
+.lp-panel { margin-bottom: 18px; }
+.lp-overview { display: grid; grid-template-columns: minmax(0,1fr) 175px; gap: 20px; padding: 16px 24px; align-items: center; }
+.lp-description { max-width: 43rem; }
+.lp-description p { color: #536775; line-height: 1.45; margin: 9px 0 14px; }
+.lp-values { display: flex; flex-wrap: wrap; gap: 10px; }
+.lp-value { background: #f1f5f7; border: 1px solid #d7e2e4; border-radius: 6px; padding: 7px 10px; font: 600 15px Consolas,monospace; }
+.lp-value:last-child { background: #e5f4ef; border-color: #b8dcd3; color: #145e55; }
+.lp-overview figure { margin: 0; text-align: center; }
+.lp-overview svg { display: block; width: 100%; height: 125px; }
+.lp-overview figcaption { font-size: 12px; color: #4f666c; }
+.lp-overview figcaption span { display: inline-block; width: 8px; height: 8px; background: #075f57; border-radius: 50%; margin-right: 5px; }
+.lp-details { border-top: 1px solid #dbe4e6; }
+.lp-details summary { padding: 10px 24px; cursor: pointer; font-weight: 600; color: #3c6266; font-size: 14px; }
+.lp-details summary:focus-visible { outline: 2px solid #087e78; outline-offset: -3px; }
+.lp-details table { width: calc(100% - 48px); border-collapse: collapse; margin: 4px 24px 16px; text-align: left; font-variant-numeric: tabular-nums; font-size: 14px; }
+.lp-details caption { text-align: left; color: #576c77; margin-bottom: 6px; }
+.lp-details td,.lp-details th { padding: 5px 8px; border-bottom: 1px solid #dde5e8; }
+.lp-details tbody tr:first-child { background: #ebf6f3; }
+@media(max-width: 550px) {
+  .lp-overview { grid-template-columns: 1fr; padding: 16px; gap: 6px; }
+  .lp-overview svg { height: 140px; }
+}
