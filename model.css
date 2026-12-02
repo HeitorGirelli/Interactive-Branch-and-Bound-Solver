@@ -89,3 +89,14 @@
   .lp-overview { grid-template-columns: 1fr; padding: 16px; gap: 6px; }
   .lp-overview svg { height: 140px; }
 }
+#editor { width:min(540px,95vw); max-width:95vw; max-height:90vh; }
+#editor label { display:grid; margin:12px 0 4px; gap:4px; font-size:14px; font-weight:600; }
+#editor input,#editor textarea { width:100%; padding:8px; border:1px solid #aabbb3; border-radius:5px; font:15px/1.45 Consolas,monospace; }
+#editor small { display:block; color:#52645e; }
+.editor-actions { display:flex; gap:8px; justify-content:flex-end; flex-wrap:wrap; }
+#restore { margin-right:auto; }
+#input-error { color:#993d25; }
+.solution { flex-wrap:wrap; }
+.model-domain { overflow-wrap:anywhere; }
+.node small { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+@media(max-width:700px){.toolbar #edit-model{grid-column:1/-1}}
